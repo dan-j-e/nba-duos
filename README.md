@@ -32,6 +32,6 @@ Run the notebooks in number order, starting with `notebooks/0_data.ipynb`.
 
 ```
 notebooks/   numbered notebooks, saved with outputs
-outputs/     figures and tables
+outputs/     figures (PNG), interactive charts (HTML) and tables
 data/        raw API cache and processed tables (not in git)
 ```
