@@ -1,0 +1,11 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Data is rebuilt from the cached API calls, not versioned
+data/raw/*
+data/processed/*
+!**/.gitkeep
