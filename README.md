@@ -9,6 +9,7 @@ This repository holds the research behind a series of basketball posts. Each stu
 | Study | Question | Status |
 |---|---|---|
 | [Duos](studies/duos/) | Which pairs of teammates make each other better, and which make each other worse? | Paused: league-wide results for 2026-27 (to 15 December) and 2025-26 |
+| [Wiggins](studies/wiggins/) | What happened to Andrew Wiggins this season? | In progress |
 
 More studies will be added here.
 
