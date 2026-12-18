@@ -9,6 +9,7 @@ This repository holds the research behind a series of basketball posts. Each stu
 | Study | Question | Status |
 |---|---|---|
 | [Duos](studies/duos/) | Which pairs of teammates make each other better, and which make each other worse? | Paused: league-wide results for 2026-27 (to 15 December) and 2025-26 |
+| [Forecast](studies/forecast/) | Can we see a player's season coming? Derrick White's 2026-27 points per game, forecast one layer at a time | In progress: layer 1 (Marcel) |
 
 More studies will be added here.
 
